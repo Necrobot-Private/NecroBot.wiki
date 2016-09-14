@@ -1,8 +1,6 @@
-# API Keys for Navigation and Elevation
+# Navigation
 
-## Navigation
-
-### Overview
+## Overview
 The navigation system has a priority queue that it goes through to find the next best navigation strategy. If a strategy fails, it will be blacklisted for the next hour.
 
 The navigation strategies we support now are:
@@ -14,12 +12,12 @@ The navigation strategies we support now are:
 1. Default - Walk between waypoints, in a straight line.
 1. Teleport - Teleport between waypoints.
 
-### Fallback Strategy:
+## Fallback Strategy:
 Google -> Mapzen -> Yours -> Default
 
 Note: Gpx and Teleport do not have fallback strategies.
 
-## Elevation
+# Elevation
 The elevation system has a priority queue that it goes through to find the next best elevation service. If a service fails, it will be blacklisted for the next hour.
 
 The elevation services we support now are:
@@ -29,15 +27,15 @@ The elevation services we support now are:
 1. Google - Requires a key, limit of 2500 requests per day per IP address. This can be the same key as the Google Directions API key for navigation, but you need to enable Elevation API in Google API Console.
 1. Default - Random elevation value
 
-## Getting API Keys
+# Getting API Keys
 
-### Google APIs
+## Google APIs
 https://console.developers.google.com/apis
 
 Enable key for both Google Maps Directions API and Google Maps Elevation API.  You can use the same key for both services, but you need to enable for both first.
 ![google-apis](https://cloud.githubusercontent.com/assets/48643/18518862/83e07f54-7a56-11e6-87b2-c090a15ac562.jpg)
 
-### Mapzen
+## Mapzen
 https://mapzen.com/developers/
 
 Get separate keys for Turn by Turn and Elevation
