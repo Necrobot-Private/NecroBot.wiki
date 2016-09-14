@@ -10,7 +10,7 @@ The navigation strategies we support now are:
 1. Google - Requires a key, limit of 2500 requests per day per IP address, human-like pathing
 1. Mapzen - Requires a key, no API limits, human-like pathing
 1. YOURS - No key required, human-like pathing
-1. Gpx - Follows gpx path
+1. Gpx - Walk between gpx waypoints
 1. Default - Walk between waypoints, in a straight line.
 1. Teleport - Teleport between waypoints.
 
