@@ -9,6 +9,6 @@ Enable key for both Google Maps Directions API and Google Maps Elevation API.  Y
 **Mapzen**
 https://mapzen.com/developers/
 
-Separate keys for Turn by Turn and Elevation
+Get separate keys for Turn by Turn and Elevation
 ![mapzen-apis](https://cloud.githubusercontent.com/assets/48643/18518961/edf2b4c0-7a56-11e6-85ce-41a1b8bf2655.jpg)
 
