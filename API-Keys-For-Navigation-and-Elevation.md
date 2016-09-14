@@ -37,18 +37,29 @@ Note: Mapzen is prioritized because it has no API limits and is fast and reliabl
 # Getting API Keys
 
 ## Google APIs
+***First***, get your Google API keys at:<br> 
+https://developers.google.com/maps/documentation/directions/get-api-key?authuser=3
+
+Then copy it to your config.json file
+
+***Second***, enable the services at:<br>
 https://console.developers.google.com/apis
 
-Enable key for both Google Maps Directions API and Google Maps Elevation API.  You can use the same key for both services, but you need to enable for both first.
+Enable key for both Google Maps Directions API and Google Maps Elevation API.
+
+***Remember!***<br>
+You can use the same key for both services, but you need to enable for both first.<br>
 ![google-apis](https://cloud.githubusercontent.com/assets/48643/18518862/83e07f54-7a56-11e6-87b2-c090a15ac562.jpg)
 
 ## Mapzen
+Get your Mapzen keys at:<br>
 https://mapzen.com/developers/
 
 Get separate keys for Turn by Turn and Elevation
 ![mapzen-apis](https://cloud.githubusercontent.com/assets/48643/18518961/edf2b4c0-7a56-11e6-85ce-41a1b8bf2655.jpg)
 
-# Example Configuration
+# Example Configuration for Walking Strategy
+***Pick one strategy that suits to you:***
 ```
 "GoogleWalkConfig": {
   "UseGoogleWalk": true,
