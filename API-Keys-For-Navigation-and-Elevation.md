@@ -48,3 +48,24 @@ https://mapzen.com/developers/
 Get separate keys for Turn by Turn and Elevation
 ![mapzen-apis](https://cloud.githubusercontent.com/assets/48643/18518961/edf2b4c0-7a56-11e6-85ce-41a1b8bf2655.jpg)
 
+# Example Configuration
+```
+"GoogleWalkConfig": {
+  "UseGoogleWalk": true,
+  "DefaultStepLength": 1.3,
+  "GoogleHeuristic": "walking",
+  "GoogleAPIKey": "my-key",
+  "Cache": true,
+  "GoogleElevationAPIKey": "my-key"
+},
+"YoursWalkConfig": {
+  "UseYoursWalk": true,
+  "YoursWalkHeuristic": "bicycle"
+},
+"MapzenWalkConfig": {
+  "UseMapzenWalk": true,
+  "MapzenTurnByTurnApiKey": "my-key",
+  "MapzenWalkHeuristic": "bicycle",
+  "MapzenElevationApiKey": "my-key"
+},
+```
