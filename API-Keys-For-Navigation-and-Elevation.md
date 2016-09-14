@@ -8,9 +8,9 @@ The navigation system has a priority queue that it goes through to find the next
 Google -> Mapzen -> Yours -> Default Walking
 
 The human navigation strategies we support now are:
-1) Google (requires a key, limit of 2500 requests per day per IP address)
-2) Mapzen (requires a key, no API limits)
-3) YOURS (no key required)
+1. Google (requires a key, limit of 2500 requests per day per IP address)
+1. Mapzen (requires a key, no API limits)
+1. YOURS (no key required)
 
 **Google APIs**
 https://console.developers.google.com/apis
