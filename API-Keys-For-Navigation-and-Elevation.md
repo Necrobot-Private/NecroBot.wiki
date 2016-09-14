@@ -24,9 +24,9 @@ The elevation system has a priority queue that it goes through to find the next 
 
 The elevation services we support now are:
 
-1. Mapzen - Requires a key, no API limits
+1. Mapzen - Requires a key, no API limits. This is a different key than Mapzen Turn by Turn key.
 1. MapQuest - No key required, no API limits
-1. Google - Requires a key, limit of 2500 requests per day per IP address
+1. Google - Requires a key, limit of 2500 requests per day per IP address. This can be the same key as the Google Directions API key for navigation, but you need to enable Elevation API in Google API Console.
 1. Default - Random elevation value
 
 ## Getting API Keys
