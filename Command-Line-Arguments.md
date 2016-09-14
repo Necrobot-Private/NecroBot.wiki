@@ -3,10 +3,10 @@
 
 ## OPTIONS:
 
--subpath: Default sub directory path (default value: "").
--jsonvalid: Default sub directory path (default value: "true").
--killswitch: Default sub directory path (default value: "true").
--latlng: Default location (set in config.json by default).
+* -subpath: Default sub directory path (default value: "").
+* -jsonvalid: Default sub directory path (default value: "true").
+* -killswitch: Default sub directory path (default value: "true").
+* -latlng: Default location (set in config.json by default).
 
 ## EXAMPLE:
 
