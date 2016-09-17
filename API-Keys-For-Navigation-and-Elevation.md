@@ -65,9 +65,9 @@ Get separate keys for Turn by Turn and Elevation
   "UseGoogleWalk": true,
   "DefaultStepLength": 1.3,
   "GoogleHeuristic": "walking",
-  "GoogleAPIKey": "you-key-here",
+  "GoogleAPIKey": "your-key-here",
   "Cache": true,
-  "GoogleElevationAPIKey": "you-key-here"
+  "GoogleElevationAPIKey": "your-key-here"
 },
 "YoursWalkConfig": {
   "UseYoursWalk": true,
@@ -75,8 +75,8 @@ Get separate keys for Turn by Turn and Elevation
 },
 "MapzenWalkConfig": {
   "UseMapzenWalk": true,
-  "MapzenTurnByTurnApiKey": "you-key-here",
+  "MapzenTurnByTurnApiKey": "your-key-here",
   "MapzenWalkHeuristic": "bicycle",
-  "MapzenElevationApiKey": "you-key-here"
+  "MapzenElevationApiKey": "your-key-here"
 },
 ```
