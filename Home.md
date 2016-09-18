@@ -11,3 +11,12 @@ Here you will find all kinds of useful information about features, settings, and
 
 _**Need help?**_<br>
 Join our Discord server @ https://discord.gg/b93tZDb 
+
+
+### Do NOT publish/share/advertise this github or discord, in any other discord server or website.
+<br><br><br><br><br><br><br><br>
+[![Stories in Ready](https://discordapp.com/api/guilds/220703917871333376/widget.png?style=banner2&time-)](https://discord.gg/7FWyWVp)
+
+[![Build status](https://ci.appveyor.com/api/projects/status/mvr6v0v99gscqxbn/branch/master?svg=true)](https://ci.appveyor.com/project/NzV/necrobot/branch/master)
+[![Github All Releases](https://img.shields.io/github/downloads/Necrobot-Private/NecroBot/total.svg?maxAge=258)](https://github.com/Necrobot-Private/NecroBot/releases)
+[![GitHub license](https://img.shields.io/badge/license-AGPL-blue.svg)](https://raw.githubusercontent.com/Necrobot-Private/NecroBot/master/LICENSE.md)
