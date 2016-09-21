@@ -1,10 +1,10 @@
 # Deploy Pokemon
-From ver. 0.9.8.7 and up, the ability for deploying your pokemon to a gym where added.<br>
-Whereever that gym have a slot available, your pokemon will deploy automatically.
+From ver. 0.9.8.7 and up, the ability to deploy a Pokemon at an open gym was added.<br>
+Whenever there is a gym slot available, your Pokemon will be deployed automatically.
 
 **Remember!**<br>
-If you run _a brand new account_, and never get a team, choose your team on Gym config.<br>
-The default color team is Yellow.
+If you run _a brand new account_, and never choose a team, choose your team in the gym config.<br>
+The default team color is Yellow.
 ```
 "GymConfig": {
    "Enable": true,
@@ -19,4 +19,4 @@ The default color team is Yellow.
 ```
 
 # Gym Battle
-.... on progess (under construction)
+.... in progess (under construction)
