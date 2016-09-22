@@ -18,5 +18,42 @@ The default team color is Yellow.
 },
 ```
 
+# Configuration Details
+
+1)`GymConfig` `Enable` option controls whether or not gyms are visited.
+
+Gyms and pokestops are both visited
+```
+"GymConfig": {
+    "Enable": true
+}
+```
+
+Only pokestops are visited
+```
+"GymConfig": {
+    "Enable": false
+}
+```
+
+2) `PrioritizeGymOverPokestop` controls whether or not gyms are prioritized over pokestops.  The default value is true.  
+
+Visits all gyms first, then move on to pokestops
+```
+"GymConfig": {
+    "Enable": true,
+    "PrioritizeGymOverPokestop": true
+}
+```
+
+Visits both pokestops and gyms, whichever one is closer
+```
+"GymConfig": {
+    "Enable": true,
+    "PrioritizeGymOverPokestop": false
+}
+```
+
+
 # Gym Battle
 .... in progess (under construction)
