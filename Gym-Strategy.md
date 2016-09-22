@@ -20,7 +20,7 @@ The default team color is Yellow.
 
 # Configuration Details
 
-1)`GymConfig` `Enable` option controls whether or not gyms are visited.
+1) `Enable` option controls whether or not gyms are visited.
 
 Gyms and pokestops are both visited
 ```
