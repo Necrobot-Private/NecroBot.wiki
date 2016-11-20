@@ -30,8 +30,11 @@ This manually mode even work with autosnipe just, so you can leave autosnipe tru
 
 Step 3: Go to mypogosnipers.com, then go to setting change sniper mode to use build in sniper and use the UUID you generate and set in the data service Identification, save setting and you are all good
 
+[Imgur](http://i.imgur.com/PAHeaHd.png)
+
 
 Step 4 : Click on any pokemon to verify that is work, you will see a notification message when you click on pokemon and the console message in bot.
+[Imgur](http://i.imgur.com/ik3AyGh.png)
 
 Step 5: Hunting as many as pokemon you want
 
