@@ -14,6 +14,7 @@
    
    - it works with javascript,so if you use any javascript blocker, feature will not work
    - web-browser is important, you should use chrome
+   - _it may snipe via Mobile Phone (but i didn't check,so may be it doesn't work)_
    - _it is separated to two methods_
       - Auto MSniper
         - <img src="https://github.com/msx752/msniper-location-service/raw/master/pic1.png" width="250">
