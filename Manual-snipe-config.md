@@ -4,7 +4,7 @@ What it does?
 
 Your bot is running , you will visit website mygoposnipers.com and looking for good pokemon, then if you want bot cach him just click on him, that's all. but before the magical happen, you need to do a very simple setup as below
 
-- Generate your unique ID, BOT & Mypogosniper will use this UUID to make a handshake, You can using 1 UUID share with all other instance of bot running (which is great , you click one and all your bot will catch him, nice isn't ). You can also share your UUID with your friend and snipe to gether , that is double cool
+- Generate your unique ID, BOT & mypogosnipers.com will use this UUID to make a handshake, You can using 1 UUID share with all other instance of bot running (which is great , you click one and all your bot will catch him, nice isn't ). You can also share your UUID with your friend and snipe to gether , that is double cool
 
 So, how UUID look like?
 UUID is a unique string you can use your personal email, phone, whatever string you think it is unique and only you know. I recommend to generate 1 UUID from here  
