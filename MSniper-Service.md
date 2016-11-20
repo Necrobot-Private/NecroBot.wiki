@@ -23,7 +23,7 @@
 
       - Identified Necrobot2
         - <img src="https://github.com/msx752/msniper-location-service/raw/master/pic2.png" width="250">
-        - only you need set `ActivateMSniper:true`to TRUE otherwise feature doesn't work
+        - **only you need set `ActivateMSniper:true`to TRUE otherwise feature doesn't work**
         - more information in the web-browser
   
 
