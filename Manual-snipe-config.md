@@ -1,4 +1,4 @@
-necrobot version > 1.0.0.30 support manual snipe , which is suite for everyone who don't want to setup auto snipe.
+Necrobot version > 1.0.0.30 support manual snipe , which is suite for everyone who don't want to setup auto snipe.
 
 What it does?
 
