@@ -95,6 +95,8 @@ Then in the individual pokemon setting
 ```
 Method 2 : Autosnipe all pokemon then exclude those pokemon you don't want snipe, see config below . In this case I want to snipe all 100% pokemon and except some crabby pokemon like zubat, pidgey.
 
+Please note that this config only work from 1.0.0.47
+
 ```
 "MinIVForAutoSnipe": 100,
 
