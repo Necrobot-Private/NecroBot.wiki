@@ -76,7 +76,8 @@ After you turn on autosnipe, bot likely to catch lot of high snipe pokemon by IV
 
 Method 1. Set AutoSnipeMinIV to 101 - Then bot won't autosnipe any pokemon, you need to overwrite pokemon individual snipe filter . For example, Only want to snipe any Lapras and 100%IV Dragonite and exclude all others pokemon, below is my config
 
-```json "MinIVForAutoSnipe": 101,
+```json 
+"MinIVForAutoSnipe": 101,
 
 Then in the individual pokemon setting
 
@@ -98,6 +99,7 @@ Method 2 : Autosnipe all pokemon then exclude those pokemon you don't want snipe
 Please note that this config only work from 1.0.0.47
 
 ```json
+
 "MinIVForAutoSnipe": 100,
 
 Then in snipe individual filter
