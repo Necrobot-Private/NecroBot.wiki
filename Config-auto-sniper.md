@@ -70,4 +70,48 @@ in excel this will be in SnipePokemonFilter sheet. you can easily navigate from 
 
 By default bot will snipe all pokemon IV>=97% and snolax, dragonite, lapras, dratini. However, auto snipe set to off by default to use it you have to turn it on as above.
 
+# My BOT sniper too much?
+
+One you turn on autosnipe, bot likely to catch lot of high snipe pokemon by IV, to avoid and configure bot to autosnipe the pokemon you want, please see the config below for you reference
+
+Method 1. Set AutoSnipeMinIV to 101 - Then bot won't autosnipe any pokemon, you need to overwrite pokemon individual snipe filter . For example, Only want to snipe any Lapras and 100%IV Dragonite and exclude all others pokemon, below is my config
+
+``` "MinIVForAutoSnipe": 101,
+
+Then in the individual pokemon setting
+
+ "Lapras": {
+      "SnipeIV": 0,
+      "Moves": [],
+      "Operator": "or",
+      "VerifiedOnly": false
+    },
+    "Dragonite": {
+      "SnipeIV": 100,
+      "Moves": [],
+      "Operator": "or",
+      "VerifiedOnly": true
+    },
+```
+Method 2 : Autosnipe all pokemon then exclude those pokemon you don't want snipe, see config below . In this case I want to snipe all 100% pokemon and except some crabby pokemon like zubat, pidgey.
+
+```
+"MinIVForAutoSnipe": 100,
+
+Then in snipe individual filter
+
+"Pidgey": {
+      "SnipeIV": 101,
+      "Moves": [],
+      "Operator": "or",
+      "VerifiedOnly": false
+    },
+    "Zubat": {
+      "SnipeIV": 101,
+      "Moves": [],
+      "Operator": "or",
+      "VerifiedOnly": true
+    },
+```
+
 Cheers. Happy hunting.
