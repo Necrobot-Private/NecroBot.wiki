@@ -72,7 +72,7 @@ By default bot will snipe all pokemon IV>=97% and snolax, dragonite, lapras, dra
 
 # My BOT sniper too much?
 
-One you turn on autosnipe, bot likely to catch lot of high snipe pokemon by IV, to avoid and configure bot to autosnipe the pokemon you want, please see the config below for you reference
+After you turn on autosnipe, bot likely to catch lot of high snipe pokemon by IV, to avoid and configure bot to autosnipe the pokemon you want, please see the config below for you reference
 
 Method 1. Set AutoSnipeMinIV to 101 - Then bot won't autosnipe any pokemon, you need to overwrite pokemon individual snipe filter . For example, Only want to snipe any Lapras and 100%IV Dragonite and exclude all others pokemon, below is my config
 
@@ -113,5 +113,6 @@ Then in snipe individual filter
       "VerifiedOnly": true
     },
 ```
+Note: mypogosnipers.com recently update with crowndedsource then some data are fake, but in most case they are work.
 
 Cheers. Happy hunting.
