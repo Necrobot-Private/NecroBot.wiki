@@ -12,8 +12,6 @@ Here you will find all kinds of useful information about features, settings, and
 _**Need help?**_<br>
 Join our Discord server @ https://discord.gg/b93tZDb 
 
-
-### Do NOT publish/share/advertise this github or discord, in any other discord server or website.
 <br><br><br><br><br><br><br><br>
 [![Stories in Ready](https://discordapp.com/api/guilds/220703917871333376/widget.png?style=banner2&time-)](https://discord.gg/7FWyWVp)
 
