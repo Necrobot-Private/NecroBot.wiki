@@ -12,7 +12,7 @@ a) Catching other pokemon while walking to your target pokemon.
 b) Spinning pokestops while walking to your target pokemon.
 c) Increase your walking speed above your "normal" walking speed while walking to your target pokemon.
 
-These are the settings that affect the walk sniping:
+These are the settings that affect the local sniping:
 
 ```
 "HumanWalkSnipeConfig": {
