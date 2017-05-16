@@ -25,6 +25,8 @@ These are the settings that affect the local sniping:
   },
 ```
 
+## Options
+
 `HumanWalkSnipeConfig.Enable` - If true, then we'll walk to the snipe target. Otherwise we do a teleport like before.  Note that you may frequently get catch flee when catching pokemon after teleport due to Niantic's new server-side checks on distance.
 
 `HumanWalkSnipeConfig.MaxDistance` - Determines which pokemon show up for sniping in the bot. Only pokemon within this range will be snipable.
