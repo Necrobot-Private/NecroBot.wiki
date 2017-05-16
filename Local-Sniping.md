@@ -1,5 +1,5 @@
-# Local Sniping
-Sniping is back!  Starting in v171, NecroBot supports local sniping. Auto sniping works as well as manual sniping is working.
+# Local Sniping (v171+)
+Sniping is back!  Starting in v171, NecroBot supports local sniping. Auto sniping works as well as manual sniping is working. Teleport and walk sniping are both supported.
 
 1) We are still feeding our bots with data from our sniping server.  However, only pokemon within a short sniping range will be processed and added to the sniping lists.  This range is configurable (see below).
 
