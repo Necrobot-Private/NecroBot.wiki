@@ -14,14 +14,16 @@ c) Increase your walking speed above your "normal" walking speed while walking t
 
 These are the settings that affect the walk sniping:
 
+```
 "HumanWalkSnipeConfig": {
     "Enable": true,
     "MaxDistance": 1500.0,
     "CatchPokemonWhileWalking": true,
     "SpinWhileWalking": true,
-    "MaxSpeedUpSpeed": 60.0,
+    "MaxSpeedUpSpeed": 200.0,
     "AllowSpeedUp": true,
   },
+```
 
 `HumanWalkSnipeConfig.Enable` - If true, then we'll walk to the snipe target. Otherwise we do a teleport like before.  Note that you may frequently get catch flee when catching pokemon after teleport due to Niantic's new server-side checks on distance.
 
