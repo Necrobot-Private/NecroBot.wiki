@@ -1,4 +1,3 @@
-<br>
 # Welcome to the NecroBot2 Wiki
 
 ***
